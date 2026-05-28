@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christian AI Assistant - Architecture</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; display: flex; justify-content: center; padding: 40px; color: #333; }
+        .architecture-container { width: 100%; max-width: 800px; display: flex; flex-direction: column; gap: 15px; }
+        .layer { background: #fff; border-radius: 8px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 6px solid; }
+        .layer-1 { border-color: #ff4b4b; } /* Streamlit Red */
+        .layer-2 { border-color: #f5a623; } /* Firewall Orange */
+        .layer-3 { border-color: #4a90e2; } /* Agent Blue */
+        .layer-4 { border-color: #50e3c2; } /* DB Green */
+        .layer-title { font-size: 1.2rem; font-weight: bold; margin-bottom: 8px; display: flex; justify-content: space-between; }
+        .file-badge { font-family: monospace; font-size: 0.9rem; background: #edf2f7; padding: 4px 8px; border-radius: 4px; color: #2d3748; font-weight: normal; }
+        .description { font-size: 0.95rem; color: #4a5568; line-height: 1.5; }
+        .arrow { text-align: center; font-size: 24px; color: #cbd5e0; margin: -5px 0; }
+        .tools-container { display: flex; gap: 15px; margin-top: 15px; }
+        .tool-box { flex: 1; background: #ebf8ff; border: 1px dashed #4a90e2; padding: 12px; border-radius: 6px; text-align: center; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<div class="architecture-container">
+    <h2 style="text-align: center; margin-bottom: 10px;">🧠 4-Layer Cognitive Architecture</h2>
+
+    <div class="layer layer-1">
+        <div class="layer-title">Layer 1: User Interface & Memory <span class="file-badge">app.py</span></div>
+        <div class="description">Streamlit frontend handling dynamic UI routing, session state memory, and parsing local multimodal file paths via Advanced Regex.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="layer layer-2">
+        <div class="layer-title">Layer 2: Pre-Flight Safety Firewall <span class="file-badge">agent.py</span></div>
+        <div class="description">Intercepts raw user input through the OpenAI Moderation API to block adversarial, violent, or toxic queries before consuming agent tokens.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="layer layer-3">
+        <div class="layer-title">Layer 3: Cognitive Router & Agent <span class="file-badge">agent.py</span></div>
+        <div class="description">A deterministic LangChain Agent (Temp=0) bound by strict denomination-aware prompt engineering to prevent hallucinations.</div>
+        <div class="tools-container">
+            <div class="tool-box"><strong>Tool 1: Image Generator</strong><br>gpt-image-2 (Saves to local disk)</div>
+            <div class="tool-box"><strong>Tool 2: Scripture Search</strong><br>Queries the local vector database</div>
+        </div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="layer layer-4">
+        <div class="layer-title">Layer 4: Hybrid RAG Engine <span class="file-badge">rag_engine.py</span></div>
+        <div class="description">Offline local database utilizing ChromaDB (Semantic Vector Search) and BM25 (Sparse Keyword Search) populated via <code>data_ingestion_pipeline.py</code>.</div>
+    </div>
+</div>
+
+</body>
+</html>

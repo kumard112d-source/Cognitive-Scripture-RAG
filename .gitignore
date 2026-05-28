@@ -1,0 +1,49 @@
+# --- Python basics ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+
+# --- OS / Editor junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Environment & secrets ---
+.env
+*.key
+*.pem
+
+# --- Databases & binaries ---
+*.sqlite3
+*.bin
+*.pkl
+*.db
+*.h5
+*.npy
+*.npz
+
+# --- Project-specific (RAG pipeline) ---
+db/
+data/
+cache/
+checkpoints/
+models/
+
+# --- Jupyter / notebooks ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Node / frontend (if any) ---
+node_modules/
+dist/
+build/
